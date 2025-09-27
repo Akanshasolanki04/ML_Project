@@ -1,0 +1,13 @@
+# Ignore large model
+trained_model.keras
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pkl
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
